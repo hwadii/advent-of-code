@@ -8,6 +8,8 @@
 
 import gleam/io
 import gleam/string
+import gleam/list
+import gleam/int
 import simplifile
 
 pub fn main() -> Nil {
@@ -35,4 +37,8 @@ pub fn lines(text: String) -> List(String) {
 pub fn read(path: String) -> String {
   let assert Ok(contents) = simplifile.read(path)
   contents
+}
+
+pub fn show_ints(xs: List(Int)) -> String {
+  xs |> list.map(int.to_string) |> string.join(", ") |> echo
 }
