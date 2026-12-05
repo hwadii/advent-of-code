@@ -1,12 +1,8 @@
 import advent
 import gleam/dict
-import gleam/function
 import gleam/int
-import gleam/io
 import gleam/list
-import gleam/option.{None, Some}
 import gleam/order
-import gleam/pair
 import gleam/result
 import gleam/string
 
